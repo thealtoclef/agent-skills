@@ -20,23 +20,9 @@ agent directories.
 
 ## External skills
 
-These skills are maintained upstream, not copied into this repository.
-The commands below install only the selected skills globally in
-`~/.agents/skills`.
-
-### [mattpocock/skills](https://github.com/mattpocock/skills)
-
-- `codebase-design`
-- `domain-modeling`
-- `grill-me`
-- `grill-with-docs`
-- `grilling`
-- `improve-codebase-architecture`
-- `pr`
-- `research`
-- `tdd`
-- `wait-what`
-- `writing-for-agents`
+Install the selected skills from all three upstream repositories globally in
+`~/.agents/skills`. `skills add` accepts one repository at a time, so this
+command uses `&&` to stop if an install fails.
 
 ```sh
 npx skills add mattpocock/skills \
@@ -54,30 +40,23 @@ npx skills add mattpocock/skills \
     research \
     tdd \
     wait-what \
-    writing-for-agents
-```
-
-### [danyuchn/first-principles-skill](https://github.com/danyuchn/first-principles-skill)
-
-- `first-principles` — Challenge requirements and assumptions before designing
-  a solution.
-
-```sh
+    writing-for-agents && \
 npx skills add danyuchn/first-principles-skill \
   --global \
   --agent universal \
   --yes \
-  --skill first-principles
-```
-
-### [anvyxhq/asd-ste100-multilingual](https://github.com/anvyxhq/asd-ste100-multilingual)
-
-- `asd-ste100` — Rewrite ambiguous technical text in English or Vietnamese.
-
-```sh
+  --skill first-principles && \
 npx skills add anvyxhq/asd-ste100-multilingual \
   --global \
   --agent universal \
   --yes \
   --skill asd-ste100
 ```
+
+## References
+
+- [mattpocock/skills](https://github.com/mattpocock/skills)
+- [danyuchn/first-principles-skill](https://github.com/danyuchn/first-principles-skill) —
+  Challenge requirements and assumptions before designing a solution.
+- [anvyxhq/asd-ste100-multilingual](https://github.com/anvyxhq/asd-ste100-multilingual) —
+  Rewrite ambiguous technical text in English or Vietnamese.
