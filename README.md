@@ -20,10 +20,11 @@ agent directories.
 
 ## External skills
 
-Source: [mattpocock/skills](https://github.com/mattpocock/skills).
 These skills are maintained upstream, not copied into this repository.
+The commands below install only the selected skills globally in
+`~/.agents/skills`.
 
-### Skills we use
+### [mattpocock/skills](https://github.com/mattpocock/skills)
 
 - `codebase-design`
 - `domain-modeling`
@@ -36,11 +37,6 @@ These skills are maintained upstream, not copied into this repository.
 - `tdd`
 - `wait-what`
 - `writing-for-agents`
-
-### Install
-
-Install only the selected skills globally in the canonical user skills
-directory:
 
 ```sh
 npx skills add mattpocock/skills \
@@ -59,4 +55,29 @@ npx skills add mattpocock/skills \
     tdd \
     wait-what \
     writing-for-agents
+```
+
+### [danyuchn/first-principles-skill](https://github.com/danyuchn/first-principles-skill)
+
+- `first-principles` — Challenge requirements and assumptions before designing
+  a solution.
+
+```sh
+npx skills add danyuchn/first-principles-skill \
+  --global \
+  --agent universal \
+  --yes \
+  --skill first-principles
+```
+
+### [anvyxhq/asd-ste100-multilingual](https://github.com/anvyxhq/asd-ste100-multilingual)
+
+- `asd-ste100` — Rewrite ambiguous technical text in English or Vietnamese.
+
+```sh
+npx skills add anvyxhq/asd-ste100-multilingual \
+  --global \
+  --agent universal \
+  --yes \
+  --skill asd-ste100
 ```
